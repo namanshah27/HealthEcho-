@@ -249,5 +249,5 @@ http://127.0.0.1:8000/docs
 
 ## Author
 
-Devarsh Mistry  
+Naman Shah
 HealthEcho
